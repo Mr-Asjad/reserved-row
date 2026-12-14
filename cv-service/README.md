@@ -1,13 +1,13 @@
 # cv-service
 
-Webcam occupancy detection for the two reserved treadmills (CLAUDE.md Phase 3).
+Webcam occupancy detection for the two reserved treadmills (docs/DESIGN.md Phase 3).
 **Zero dependency on the booking service** — they only meet in
 `integration/nudge_engine.py` (Phase 4).
 
 Occupancy detection only: "is a person present in zone X". No facial
-recognition, no re-ID, no identity database (CLAUDE.md "Core Product Decisions").
+recognition, no re-ID, no identity database (docs/DESIGN.md "Core Product Decisions").
 
-## Approach (CLAUDE.md "Zone Detection Approach")
+## Approach (docs/DESIGN.md "Zone Detection Approach")
 
 ```
 frame

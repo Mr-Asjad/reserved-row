@@ -1,4 +1,4 @@
-"""Zone definitions -- rectangles in FLOOR coordinates (CLAUDE.md "Zone Detection
+"""Zone definitions -- rectangles in FLOOR coordinates (docs/DESIGN.md "Zone Detection
 Approach"), NOT camera-pixel boxes.
 
 A person's floor position (their ankle anchor, projected through the homography)

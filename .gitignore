@@ -1,7 +1,14 @@
 .venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 .env
 node_modules/
+web/dist/
 *.pt
 *.onnx
+# created when the app runs
+data/
+# local notes for AI tools
+CLAUDE.md
+session*.md

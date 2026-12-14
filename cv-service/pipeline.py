@@ -6,7 +6,7 @@
             ...  # zone went occupied / empty
     pipeline.snapshot()  # current ZoneStatus per zone
 
-See CLAUDE.md "Zone Detection Approach": anchor = feet (pose), projected through a
+See docs/DESIGN.md "Zone Detection Approach": anchor = feet (pose), projected through a
 homography, tested against floor-space rectangles, with a majority vote on the
 per-track zone assignment before the occupancy debounce.
 """

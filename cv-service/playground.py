@@ -1,4 +1,4 @@
-"""Reserved Row -- CV Playground (CLAUDE.md Phase 3).
+"""Reserved Row -- CV Playground (docs/DESIGN.md Phase 3).
 
     streamlit run playground.py
 

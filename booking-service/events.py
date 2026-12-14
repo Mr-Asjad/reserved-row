@@ -2,7 +2,7 @@
 
 Every booking / rejection / no-show / nudge is recorded with a timestamp. This
 is the trail behind the "schedule adherence %" demo metric and a debugging log
-during development (CLAUDE.md "Conventions").
+during development (docs/DESIGN.md "Conventions").
 """
 from __future__ import annotations
 

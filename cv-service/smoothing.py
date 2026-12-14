@@ -1,4 +1,4 @@
-"""Majority-vote smoothing of per-track zone assignment (CLAUDE.md step 4).
+"""Majority-vote smoothing of per-track zone assignment (docs/DESIGN.md step 4).
 
 A runner reaching between two machines for a water bottle makes their anchor
 point flick across a zone boundary. Require the assignment to win a majority

@@ -1,4 +1,4 @@
-"""CLI runner for the CV occupancy service (CLAUDE.md Phase 3).
+"""CLI runner for the CV occupancy service (docs/DESIGN.md Phase 3).
 
     python run.py --source 0            # webcam
     python run.py --source clip.mp4 --show

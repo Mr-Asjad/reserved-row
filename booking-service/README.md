@@ -1,9 +1,9 @@
 # booking-service
 
 Booking data model + scheduler for the Reserved Row system. Runs with **zero
-dependency on the CV service** (CLAUDE.md "Architecture").
+dependency on the CV service** (docs/DESIGN.md "Architecture").
 
-## Status — Phases 1 & 2 complete
+## What is here
 
 - `models.py` — `Member`, `Machine`, `Booking`, `SlotRequest`, `SlotSuggestion`,
   interval math, and the default 6-treadmill gym (first 2 reserved).
@@ -19,9 +19,9 @@ dependency on the CV service** (CLAUDE.md "Architecture").
   logs every accept / cancel / reject. `build_service()` wires a persistent
   SQLite store + JSONL event log for the UI / dashboard / nudge engine.
 - `members.py` — `DEFAULT_MEMBERS`, the fixed demo roster (no persistent
-  identity system — see CLAUDE.md "Out of Scope").
+  identity system — see docs/DESIGN.md "Out of Scope").
 
-Phase 2's reservation UI lives in `../booking-ui/` (Streamlit).
+The booking screen lives in `../web/`, over the API in `../api/`.
 
 ## Run
 
@@ -35,5 +35,5 @@ pytest                # unit tests (simple scheduler + both stores)
 
 ```bash
 SCHEDULER_MODE=simple pytest      # default
-SCHEDULER_MODE=cpsat  python ...  # Phase 5 — needs ortools, not yet implemented
+SCHEDULER_MODE=cpsat  python ...  # needs ortools
 ```

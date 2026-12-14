@@ -1,4 +1,4 @@
-"""Camera-pixel -> top-down floor-plane projection (CLAUDE.md "Zone Detection Approach").
+"""Camera-pixel -> top-down floor-plane projection (docs/DESIGN.md "Zone Detection Approach").
 
 Calibrate once: pick 4 points in the camera image that form a rectangle on the
 gym floor (mat corners, floor tape, tile seams). They map to the 4 corners of a

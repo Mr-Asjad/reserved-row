@@ -1,7 +1,7 @@
 """Make `booking-service/` importable and define shared data paths.
 
 The nudge engine is the one place the booking service and the CV service meet
-(CLAUDE.md "Architecture"). It imports the booking service directly; the CV
+(docs/DESIGN.md "Architecture"). It imports the booking service directly; the CV
 service is consumed only through its data contract (`ZoneStateChange` records),
 so it is *not* put on the path here -- both services define a top-level `config`
 module and cannot share one interpreter's import namespace.

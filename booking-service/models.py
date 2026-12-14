@@ -1,4 +1,4 @@
-"""Core data model for the booking service (CLAUDE.md Phase 1).
+"""Core data model for the booking service (docs/DESIGN.md Phase 1).
 
 Plain dataclasses plus the interval math the schedulers share. Nothing here
 knows about SQLite, CP-SAT, the CV service, or the dashboard.
@@ -115,7 +115,7 @@ class SlotSuggestion:
         return self.start - self.request.earliest_start
 
 
-# The gym: 6 treadmills, the first 2 reserved (CLAUDE.md "Core Product Decisions").
+# The gym: 6 treadmills, the first 2 reserved (docs/DESIGN.md "Core Product Decisions").
 DEFAULT_MACHINES: tuple[Machine, ...] = (
     Machine("treadmill-1", "Treadmill 1", is_reserved=True),
     Machine("treadmill-2", "Treadmill 2", is_reserved=True),

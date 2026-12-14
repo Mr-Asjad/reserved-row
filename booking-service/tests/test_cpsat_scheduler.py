@@ -2,7 +2,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-pytest.importorskip("ortools")  # CP-SAT mode is optional (CLAUDE.md "CP-SAT Toggle")
+pytest.importorskip("ortools")  # CP-SAT mode is optional (docs/DESIGN.md "CP-SAT Toggle")
 
 from cpsat_scheduler import CpSatScheduler
 from models import Booking, BookingStatus, SlotRequest

@@ -1,4 +1,4 @@
-"""The closed loop (CLAUDE.md Phase 4).
+"""The closed loop (docs/DESIGN.md Phase 4).
 
 Compares live per-machine occupancy against the booking service's active
 reservations and fires two kinds of soft event -- never a hard lockout:
@@ -8,7 +8,7 @@ reservations and fires two kinds of soft event -- never a hard lockout:
     booking is released (status -> NO_SHOW) so the timeline frees up.
   * **soft nudge** -- a reservation is about to start (within the nudge window)
     and someone is already on the machine. There is no identity system
-    (CLAUDE.md "Out of Scope"), so any occupant in that pre-start window is
+    (docs/DESIGN.md "Out of Scope"), so any occupant in that pre-start window is
     treated as a non-reserver and nudged once.
 
 Both are logged to the booking service's event log, which is what produces the

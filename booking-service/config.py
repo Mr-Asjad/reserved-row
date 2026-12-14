@@ -1,7 +1,7 @@
 """Configuration for the booking service.
 
 All tunable durations and the scheduler mode live here, never hardcoded in logic
-(see CLAUDE.md "Conventions"). Every value can be overridden with an env var so
+(see docs/DESIGN.md "Conventions"). Every value can be overridden with an env var so
 the demo and tests can retune without code changes.
 """
 from __future__ import annotations
@@ -24,7 +24,7 @@ def _float_env(name: str, default: float) -> float:
     return float(raw)
 
 
-# "simple" (default) | "cpsat" -- see CLAUDE.md "CP-SAT Toggle".
+# "simple" (default) | "cpsat" -- see docs/DESIGN.md "CP-SAT Toggle".
 SCHEDULER_MODE: str = os.environ.get("SCHEDULER_MODE", "simple").strip().lower()
 VALID_SCHEDULER_MODES: tuple[str, ...] = ("simple", "cpsat")
 

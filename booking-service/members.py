@@ -1,7 +1,7 @@
 """Demo member roster.
 
 Members are a small fixed roster for the demo. There is deliberately no
-persistent per-person identity system (CLAUDE.md "Out of Scope") -- these records
+persistent per-person identity system (docs/DESIGN.md "Out of Scope") -- these records
 carry nothing but a name and a premium flag. The basic member exists so the
 "only premium members may reserve" rejection path is demoable.
 """

@@ -2,7 +2,7 @@
 
 This is the reference implementation. `cpsat_scheduler.py` (Phase 5) must expose
 the same `Scheduler` interface so it is a drop-in swap. No CP-SAT / OR-Tools code
-belongs in this file or leaks outward (CLAUDE.md "CP-SAT Toggle").
+belongs in this file or leaks outward (docs/DESIGN.md "CP-SAT Toggle").
 
 Both modes must produce a *valid* (non-overlapping) schedule. This one assigns
 each request greedily to the earliest opening; CP-SAT mode is allowed to find a

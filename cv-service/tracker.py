@@ -2,7 +2,7 @@
 
 Assigns short-lived integer ids to person detections across frames by nearest-
 centroid matching. Identity is intentionally ephemeral -- we only need "how many
-distinct people are in this zone right now", never who they are (CLAUDE.md
+distinct people are in this zone right now", never who they are (docs/DESIGN.md
 "Core Product Decisions").
 """
 from __future__ import annotations

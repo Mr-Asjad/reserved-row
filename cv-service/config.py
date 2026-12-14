@@ -1,8 +1,8 @@
 """Configuration for the CV occupancy service.
 
-Runs independently of the booking service (CLAUDE.md "Architecture"). Zone
+Runs independently of the booking service (docs/DESIGN.md "Architecture"). Zone
 rectangles, calibration, and every debounce/tracker duration live here, never
-hardcoded in logic (CLAUDE.md "Conventions"). Env vars override every value.
+hardcoded in logic (docs/DESIGN.md "Conventions"). Env vars override every value.
 """
 from __future__ import annotations
 

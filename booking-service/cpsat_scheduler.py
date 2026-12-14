@@ -1,4 +1,4 @@
-"""CP-SAT scheduler mode (CLAUDE.md "CP-SAT Toggle" / Phase 5).
+"""CP-SAT scheduler mode (docs/DESIGN.md "CP-SAT Toggle" / Phase 5).
 
 An optional step-up from `SimpleScheduler` with the same `Scheduler` interface,
 so `build_scheduler("cpsat")` swaps it in and nothing else changes.
@@ -11,7 +11,7 @@ CP-SAT instead solves for the machine + start-time assignment that minimises the
 
 Everything else -- feasibility checks (`is_available`) and the trivial
 single-request case -- delegates to `SimpleScheduler`; greedy is already optimal
-there. OR-Tools is imported lazily and only this module references it (CLAUDE.md:
+there. OR-Tools is imported lazily and only this module references it (docs/DESIGN.md:
 no CP-SAT code in models.py, the CV service, or the dashboard).
 """
 from __future__ import annotations

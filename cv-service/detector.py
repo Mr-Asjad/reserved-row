@@ -1,11 +1,11 @@
-"""Pose detection + feet anchor extraction (CLAUDE.md "Zone Detection Approach").
+"""Pose detection + feet anchor extraction (docs/DESIGN.md "Zone Detection Approach").
 
 `PoseDetector` is the interface the pipeline depends on. `YoloPoseDetector` is
 the real backend (lazy-imports ultralytics); `ScriptedPoseDetector` replays fixed
 detections for tests and the no-camera demo.
 
 Detections carry a normalized bbox + 17 normalized COCO keypoints -- no identity,
-no re-ID (CLAUDE.md "Core Product Decisions").
+no re-ID (docs/DESIGN.md "Core Product Decisions").
 """
 from __future__ import annotations
 
